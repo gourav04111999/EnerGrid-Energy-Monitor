@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EnerGrid</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=DM+Mono&display=swap">
+    <link rel="stylesheet" href="EGM.css"></head>
+<body>
+    <header>
+        <div class="logo">EnerGrid</div>
+        <div id="clock"></div>
+    </header>
+    <main>
+        <div class="kpi-row">
+            <div class="kpi-card green">
+                <div class="kpi-label">Current Output</div>
+                <div class="kpi-value" id="kpi-output">0.0</div>
+                <div class="kpi-sub">KW</div>
+            </div>
+            <div class="kpi-card blue">
+                <div class="kpi-label">Grid Consumption</div>
+                <div class="kpi-value" id="kpi-grid">0.0</div>
+                <div class="kpi-sub">KW</div>
+            </div>
+            <div class="kpi-card yellow">
+                <div class="kpi-label">Battery SOC</div>
+                <div class="kpi-value" id="kpi-soc">0</div>
+                <div class="kpi-sub">%</div>
+            </div>
+            <div class="kpi-card red">
+                <div class="kpi-label">CO2 Saved</div>
+                <div class="kpi-value" id="kpi-co2">0.0</div>
+                <div class="kpi-sub">kg</div>
+            </div>
+        </div>
+        <div class="bar-track">
+            <div class="bar-fill" id="bar-solar" style="width:0%"></div>
+        </div>
+        <canvas id="linechart" height="200"></canvas>
+        <canvas id="gaugeCanvas" width="200" height="110"></canvas>
+        <div id="bar-wind" style="width: 0%"></div>
+        <div id="bar-batt" style="width: 0%"></div>
+        <div id="bar-grid-src" style="width: 0%;"></div>
+    </main>
+    <script src="EGM.js"></script>
+</body>
+</html>

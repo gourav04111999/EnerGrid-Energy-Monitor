@@ -1,0 +1,46 @@
+:root {
+    --bg: #090c12;
+    --panel: #0d1117;
+    --border: #1a2236;
+    --accent: #00e5a0;
+    --accent4: #ffb400;
+    --text: #c8d8f0;
+    --muted: #4a6080;
+}
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Mono', monospace;
+}
+@media (max-width: 900px) {
+    .kpi-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .mid-row {
+        grid-template-columns: 1fr;
+    }
+    .bottom-row {
+        grid-template-columns: 1fr;
+    }
+}
+.kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+.kpi-card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    padding: 22px;
+}
+.kpi-card::before {
+    content: '';
+    display: block;
+    height: 2px;
+    background: var(--accent);
+}
+.bar-fill {
+    height: 6px;
+    background: var(--accent4);
+    transition: width 0.8s ease;
+}
